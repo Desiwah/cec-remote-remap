@@ -1,6 +1,6 @@
 # 📜 Privacy Policy for CEC Remote Remap
 
-**Effective Date:** November 9, 2026
+**Effective Date:** November 29, 2026
 
 CEC Remote Remap is a utility for **NVIDIA Shield** and other **Android TV** devices that lets users remap the buttons on their TV remote (HDMI-CEC). Everything the app does with your buttons, your screen and your typing happens on your device and never leaves it. The only part that uses the internet is **Google Play's purchase system**, which handles the optional Pro unlock (see section 5).
 
@@ -81,6 +81,6 @@ This Privacy Policy may be updated to reflect app improvements. The "Effective D
 
 CEC Remote Remap is developed by **Desiderius** (the developer name shown on Google Play). If you have any questions about your privacy or this app, please contact the developer:
 
-- **Email:** supertocka@gmail.com
+- **Email:** desiwah@pm.me
 - **Discord:** `desi1077`
 - **GitHub:** [Issues](https://github.com/Desiwah/cec-remote-remap/issues)
