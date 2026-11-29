@@ -41,7 +41,7 @@
 
 # **Download**
 
-Coming soon on Google Play.
+<a href="https://play.google.com/store/apps/details?id=com.desiwah.cecremap"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="80"></a>
 
 &nbsp;
 
@@ -73,7 +73,7 @@ Coming soon on Google Play.
 
 📜 [Privacy Policy](./privacy_policy.md)
 
-NVIDIA and SHIELD are trademarks of NVIDIA Corporation. Android, Android TV and Google Play are trademarks of Google LLC. HDMI is a trademark of HDMI Licensing Administrator, Inc. CEC Remote Remap is not affiliated with or endorsed by them.
+NVIDIA and SHIELD are trademarks of NVIDIA Corporation. Android, Android TV, Google Play and the Google Play logo are trademarks of Google LLC. HDMI is a trademark of HDMI Licensing Administrator, Inc. CEC Remote Remap is not affiliated with or endorsed by them.
 
 &nbsp;
 
